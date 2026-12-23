@@ -1,0 +1,19 @@
+# creator-course-contract-signing-java
+
+> A layered Java service that signs course creator contract PDFs and returns an expiring download response.
+
+## What this repository proves
+
+User outcome: Shows a complete server-side contract signing and expiring download workflow with no SDK dependency.
+Use case: course contract signing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `java.net.http.HttpClient`
+
+Infrai capabilities used: pdf.sign, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `src/test/java/ContractSigningServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
